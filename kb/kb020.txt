@@ -1,0 +1,5 @@
+- id: kb-020
+topic: taste-profile
+text: Daily Brew Original Black cold brew is smooth and low-acid with notes
+of dark chocolate and caramel. It can be served over ice, diluted with water
+or milk, or used as a base for coffee cocktails and desserts.

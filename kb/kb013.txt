@@ -1,0 +1,5 @@
+- id: kb-013
+topic: expiry
+text: The best-before date is printed on the bottom of every bottle and
+on the side of instant coffee jars. Unopened cold brew bottles are good for
+6 months from the manufacturing date when stored in a cool, dark place.

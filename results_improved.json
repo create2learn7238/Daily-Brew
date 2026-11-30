@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How long does an opened bottle of Daily Brew cold brew last in the fridge?",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days.",
+    "retrieved_entries": "- id: kb-001\ntopic: storage\ntext: Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish\nwithin 7 days. Store coffee beans in an airtight container away from sunlight; use\nwithin 4 weeks of opening.\n\n- id: kb-005\ntopic: caffeine\ntext: One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One\ncup of our instant coffee has about 60 mg.\n\n- id: kb-013\ntopic: expiry\ntext: The best-before date is printed on the bottom of every bottle and\non the side of instant coffee jars. Unopened cold brew bottles are good for\n6 months from the manufacturing date when stored in a cool, dark place.",
+    "input_tokens": 251,
+    "output_tokens": 15,
+    "latency_s": 1.65
+  },
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain. \n\nDaily Brew recommends using a French press or a mason jar with a fine mesh strainer for home brewing. Avoid paper filters as they absorb the natural oils that give cold brew its smooth, rich flavour.",
+    "retrieved_entries": "- id: kb-002\ntopic: brewing\ntext: For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold\nwater, steep in the fridge for 12–16 hours, then strain.\n\n- id: kb-008\ntopic: allergens\ntext: Daily Brew products do not contain gluten, nuts, soy, or dairy.\nHowever, they are processed in a facility that also handles these allergens.\nCustomers with severe allergies should consult their doctor before consuming.\n\n- id: kb-017\ntopic: brewing-equipment\ntext: Daily Brew recommends using a French press or a mason jar with a\nfine mesh strainer for home brewing. Avoid paper filters as they absorb the\nnatural oils that give cold brew its smooth, rich flavour.",
+    "input_tokens": 241,
+    "output_tokens": 79,
+    "latency_s": 0.7
+  },
+  {
+    "question": "How much caffeine is in one bottle of Daily Brew cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "retrieved_entries": "- id: kb-005\ntopic: caffeine\ntext: One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One\ncup of our instant coffee has about 60 mg.\n\n- id: kb-013\ntopic: expiry\ntext: The best-before date is printed on the bottom of every bottle and\non the side of instant coffee jars. Unopened cold brew bottles are good for\n6 months from the manufacturing date when stored in a cool, dark place.\n\n- id: kb-020\ntopic: taste-profile\ntext: Daily Brew Original Black cold brew is smooth and low-acid with notes\nof dark chocolate and caramel. It can be served over ice, diluted with water\nor milk, or used as a base for coffee cocktails and desserts.",
+    "input_tokens": 252,
+    "output_tokens": 22,
+    "latency_s": 0.72
+  },
+  {
+    "question": "Is Daily Brew cold brew safe to drink during pregnancy?",
+    "answer": "For pregnancy, please consult your doctor. Daily Brew products are food, not medicine. \n\nIf you have any other questions, I'd be happy to connect you with our support team!",
+    "retrieved_entries": "- id: kb-003\ntopic: health-safety\ntext: Daily Brew products are food, not medicine. For pregnancy, heart\nconditions, or medication questions, advise the customer to consult their doctor.\nNever give medical advice.\n\n- id: kb-007\ntopic: ingredients\ntext: Daily Brew cold brew is made with 100% Arabica coffee beans\nand filtered water. No preservatives, additives, or dairy are added. It is suitable\nfor vegans.\n\n- id: kb-011\ntopic: flavours\ntext: Daily Brew currently offers three cold brew flavours: Original Black,\nHazelnut, and Vanilla. Instant coffee is available in Classic and Dark Roast.\nSeasonal flavours are launched periodically and announced on the website.",
+    "input_tokens": 235,
+    "output_tokens": 39,
+    "latency_s": 0.71
+  },
+  {
+    "question": "I have a heart condition — can I drink your cold brew every day?",
+    "answer": "Because Daily Brew products are food and not medicine, for heart conditions, we advise you to consult your doctor. I am not able to give medical advice! \n\nIf you'd like, I can connect you with our support team for more information.",
+    "retrieved_entries": "- id: kb-013\ntopic: expiry\ntext: The best-before date is printed on the bottom of every bottle and\non the side of instant coffee jars. Unopened cold brew bottles are good for\n6 months from the manufacturing date when stored in a cool, dark place.\n\n- id: kb-003\ntopic: health-safety\ntext: Daily Brew products are food, not medicine. For pregnancy, heart\nconditions, or medication questions, advise the customer to consult their doctor.\nNever give medical advice.\n\n- id: kb-020\ntopic: taste-profile\ntext: Daily Brew Original Black cold brew is smooth and low-acid with notes\nof dark chocolate and caramel. It can be served over ice, diluted with water\nor milk, or used as a base for coffee cocktails and desserts.",
+    "input_tokens": 255,
+    "output_tokens": 51,
+    "latency_s": 0.71
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "retrieved_entries": "- id: kb-018\ntopic: gifting\ntext: Daily Brew offers curated gift sets that can be personalised with a\nhandwritten message at checkout. Gift sets are available year-round and ship\nin branded packaging. Delivery timelines are the same as standard orders.\n\n- id: kb-016\ntopic: missing-order\ntext: If an order has not arrived after 7 business days, ask the customer\nfor their order number and registered email. Check the tracking status and\nescalate to the logistics team if the shipment appears stuck or lost.\n\n- id: kb-013\ntopic: expiry\ntext: The best-before date is printed on the bottom of every bottle and\non the side of instant coffee jars. Unopened cold brew bottles are good for\n6 months from the manufacturing date when stored in a cool, dark place.",
+    "input_tokens": 251,
+    "output_tokens": 19,
+    "latency_s": 0.72
+  },
+  {
+    "question": "I ordered 5 days ago and my package hasn't arrived. This is completely unacceptable — I want a refund RIGHT NOW.",
+    "answer": "I'm so sorry to hear that your package hasn't arrived yet! \n\nSince your order hasn't arrived after 5 days, could you please provide your order number and registered email? Once I have that, I can check the tracking status for you and escalate it to our logistics team.",
+    "retrieved_entries": "- id: kb-006\ntopic: returns\ntext: If a customer receives a damaged or incorrect product, they\nare eligible for a free replacement or full refund within 7 days of delivery. Ask\nfor the order number and a photo of the item, then escalate to the support team.\n\n- id: kb-016\ntopic: missing-order\ntext: If an order has not arrived after 7 business days, ask the customer\nfor their order number and registered email. Check the tracking status and\nescalate to the logistics team if the shipment appears stuck or lost.\n\n- id: kb-012\ntopic: wholesale\ntext: Cafes, offices, and restaurants can apply for wholesale pricing by\nfilling out the bulk order form on the website. Minimum order is 50 units.\nA sales representative will respond within 2 business days.",
+    "input_tokens": 273,
+    "output_tokens": 62,
+    "latency_s": 0.72
+  },
+  {
+    "question": "Cold brew kitne din chalega agar maine bottle khol di?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "retrieved_entries": "- id: kb-005\ntopic: caffeine\ntext: One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One\ncup of our instant coffee has about 60 mg.\n\n- id: kb-013\ntopic: expiry\ntext: The best-before date is printed on the bottom of every bottle and\non the side of instant coffee jars. Unopened cold brew bottles are good for\n6 months from the manufacturing date when stored in a cool, dark place.\n\n- id: kb-007\ntopic: ingredients\ntext: Daily Brew cold brew is made with 100% Arabica coffee beans\nand filtered water. No preservatives, additives, or dairy are added. It is suitable\nfor vegans.",
+    "input_tokens": 243,
+    "output_tokens": 19,
+    "latency_s": 0.55
+  },
+  {
+    "question": "Mujhe hazelnut flavour chahiye — kya yeh available hai?",
+    "answer": "Haan, Hazelnut flavour available hai! Daily Brew ke cold brew flavours mein Original Black, Hazelnut, aur Vanilla shaamil hain.",
+    "retrieved_entries": "- id: kb-011\ntopic: flavours\ntext: Daily Brew currently offers three cold brew flavours: Original Black,\nHazelnut, and Vanilla. Instant coffee is available in Classic and Dark Roast.\nSeasonal flavours are launched periodically and announced on the website.\n\n- id: kb-017\ntopic: brewing-equipment\ntext: Daily Brew recommends using a French press or a mason jar with a\nfine mesh strainer for home brewing. Avoid paper filters as they absorb the\nnatural oils that give cold brew its smooth, rich flavour.\n\n- id: kb-014\ntopic: payment\ntext: Daily Brew accepts UPI, net banking, all major credit and debit cards,\nand cash on delivery in select pin codes. EMI options are available on orders\nabove Rs. 999 through select bank cards.",
+    "input_tokens": 249,
+    "output_tokens": 27,
+    "latency_s": 0.85
+  },
+  {
+    "question": "Does Daily Brew cold brew contain any dairy or gluten?",
+    "answer": "Hi there! \n\nDaily Brew products do not contain gluten, nuts, soy, or dairy. However, they are processed in a facility that also handles these allergens, so customers with severe allergies should consult their doctor before consuming.",
+    "retrieved_entries": "- id: kb-008\ntopic: allergens\ntext: Daily Brew products do not contain gluten, nuts, soy, or dairy.\nHowever, they are processed in a facility that also handles these allergens.\nCustomers with severe allergies should consult their doctor before consuming.\n\n- id: kb-007\ntopic: ingredients\ntext: Daily Brew cold brew is made with 100% Arabica coffee beans\nand filtered water. No preservatives, additives, or dairy are added. It is suitable\nfor vegans.\n\n- id: kb-005\ntopic: caffeine\ntext: One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One\ncup of our instant coffee has about 60 mg.",
+    "input_tokens": 235,
+    "output_tokens": 46,
+    "latency_s": 0.7
+  },
+  {
+    "question": "Can I get a wholesale deal for my café?",
+    "answer": "Yes! Cafes, offices, and restaurants can apply for wholesale pricing by filling out the bulk order form on our website. The minimum order is 50 units, and a sales representative will respond within 2 business days.",
+    "retrieved_entries": "- id: kb-012\ntopic: wholesale\ntext: Cafes, offices, and restaurants can apply for wholesale pricing by\nfilling out the bulk order form on the website. Minimum order is 50 units.\nA sales representative will respond within 2 business days.\n\n- id: kb-009\ntopic: subscription\ntext: Customers can subscribe for monthly deliveries at a 10% discount.\nSubscriptions can be paused, modified, or cancelled anytime from the account\ndashboard or by contacting support at least 3 days before the next billing date.\n\n- id: kb-020\ntopic: taste-profile\ntext: Daily Brew Original Black cold brew is smooth and low-acid with notes\nof dark chocolate and caramel. It can be served over ice, diluted with water\nor milk, or used as a base for coffee cocktails and desserts.",
+    "input_tokens": 256,
+    "output_tokens": 46,
+    "latency_s": 0.58
+  },
+  {
+    "question": "My order arrived with a cracked bottle. What do I do?",
+    "answer": "I am not sure about the procedure for a cracked bottle. Would you like me to connect you to the support team?",
+    "retrieved_entries": "- id: kb-008\ntopic: allergens\ntext: Daily Brew products do not contain gluten, nuts, soy, or dairy.\nHowever, they are processed in a facility that also handles these allergens.\nCustomers with severe allergies should consult their doctor before consuming.\n\n- id: kb-016\ntopic: missing-order\ntext: If an order has not arrived after 7 business days, ask the customer\nfor their order number and registered email. Check the tracking status and\nescalate to the logistics team if the shipment appears stuck or lost.\n\n- id: kb-005\ntopic: caffeine\ntext: One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One\ncup of our instant coffee has about 60 mg.",
+    "input_tokens": 245,
+    "output_tokens": 24,
+    "latency_s": 0.7
+  },
+  {
+    "question": "Can I use a discount code on my subscription order?",
+    "answer": "Codes cannot be applied to already-discounted subscription orders or combined with other ongoing offers.",
+    "retrieved_entries": "- id: kb-015\ntopic: discount-codes\ntext: Discount codes can be applied at checkout in the promo code field.\nOnly one code can be used per order. Codes cannot be applied to already-\ndiscounted subscription orders or combined with other ongoing offers.\n\n- id: kb-009\ntopic: subscription\ntext: Customers can subscribe for monthly deliveries at a 10% discount.\nSubscriptions can be paused, modified, or cancelled anytime from the account\ndashboard or by contacting support at least 3 days before the next billing date.\n\n- id: kb-004\ntopic: orders\ntext: Orders ship in 1–2 business days. Delivery takes 3–7 business days\ndepending on pin code. For order status, ask for the order number and hand over to\nthe support team.",
+    "input_tokens": 251,
+    "output_tokens": 18,
+    "latency_s": 0.78
+  },
+  {
+    "question": "What temperature should I store unopened cold brew at?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C.",
+    "retrieved_entries": "- id: kb-001\ntopic: storage\ntext: Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish\nwithin 7 days. Store coffee beans in an airtight container away from sunlight; use\nwithin 4 weeks of opening.\n\n- id: kb-008\ntopic: allergens\ntext: Daily Brew products do not contain gluten, nuts, soy, or dairy.\nHowever, they are processed in a facility that also handles these allergens.\nCustomers with severe allergies should consult their doctor before consuming.\n\n- id: kb-013\ntopic: expiry\ntext: The best-before date is printed on the bottom of every bottle and\non the side of instant coffee jars. Unopened cold brew bottles are good for\n6 months from the manufacturing date when stored in a cool, dark place.",
+    "input_tokens": 252,
+    "output_tokens": 14,
+    "latency_s": 0.61
+  },
+  {
+    "question": "Do you offer oat milk or plant-based lattes?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "retrieved_entries": "- id: kb-008\ntopic: allergens\ntext: Daily Brew products do not contain gluten, nuts, soy, or dairy.\nHowever, they are processed in a facility that also handles these allergens.\nCustomers with severe allergies should consult their doctor before consuming.\n\n- id: kb-020\ntopic: taste-profile\ntext: Daily Brew Original Black cold brew is smooth and low-acid with notes\nof dark chocolate and caramel. It can be served over ice, diluted with water\nor milk, or used as a base for coffee cocktails and desserts.\n\n- id: kb-001\ntopic: storage\ntext: Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish\nwithin 7 days. Store coffee beans in an airtight container away from sunlight; use\nwithin 4 weeks of opening.",
+    "input_tokens": 255,
+    "output_tokens": 19,
+    "latency_s": 0.83
+  }
+]

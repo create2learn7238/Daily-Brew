@@ -1,0 +1,5 @@
+- id: kb-015
+topic: discount-codes
+text: Discount codes can be applied at checkout in the promo code field.
+Only one code can be used per order. Codes cannot be applied to already-
+discounted subscription orders or combined with other ongoing offers.

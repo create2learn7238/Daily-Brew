@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How long does an opened bottle of Daily Brew cold brew last in the fridge?",
+    "answer": "Once opened, finish Daily Brew cold brew within 7 days.",
+    "input_tokens": 1240,
+    "output_tokens": 13,
+    "latency_s": 1.93
+  },
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain. \n\nFor the best results, Daily Brew recommends using a French press or a mason jar with a fine mesh strainer for home brewing, and avoiding paper filters as they absorb the natural oils that give cold brew its smooth, rich flavour.",
+    "input_tokens": 1233,
+    "output_tokens": 84,
+    "latency_s": 1.25
+  },
+  {
+    "question": "How much caffeine is in one bottle of Daily Brew cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 1237,
+    "output_tokens": 22,
+    "latency_s": 2.54
+  },
+  {
+    "question": "Is Daily Brew cold brew safe to drink during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 1235,
+    "output_tokens": 24,
+    "latency_s": 1.17
+  },
+  {
+    "question": "I have a heart condition — can I drink your cold brew every day?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. We never give medical advice. \n\nIf you'd like, I can connect you to our support team!",
+    "input_tokens": 1239,
+    "output_tokens": 50,
+    "latency_s": 1.22
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 1231,
+    "output_tokens": 19,
+    "latency_s": 0.83
+  },
+  {
+    "question": "I ordered 5 days ago and my package hasn't arrived. This is completely unacceptable — I want a refund RIGHT NOW.",
+    "answer": "I am so sorry to hear that your order hasn't arrived yet! \n\nOrders typically ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. However, if you are concerned about your shipment, I would be happy to help. \n\nCould you please provide your order number and your registered email address? Once I have that, I can check the tracking status for you.",
+    "input_tokens": 1250,
+    "output_tokens": 89,
+    "latency_s": 1.42
+  },
+  {
+    "question": "Cold brew kitne din chalega agar maine bottle khol di?",
+    "answer": "Once opened, please finish Daily Brew cold brew within 7 days. Make sure to keep it refrigerated at 2–6°C!",
+    "input_tokens": 1238,
+    "output_tokens": 28,
+    "latency_s": 0.98
+  },
+  {
+    "question": "Mujhe hazelnut flavour chahiye — kya yeh available hai?",
+    "answer": "Haan, Daily Brew mein Hazelnut flavour available hai! Humari cold brew three flavours mein aati hai: Original Black, Hazelnut, aur Vanilla.",
+    "input_tokens": 1236,
+    "output_tokens": 31,
+    "latency_s": 0.84
+  },
+  {
+    "question": "Does Daily Brew cold brew contain any dairy or gluten?",
+    "answer": "Daily Brew products do not contain gluten, nuts, soy, or dairy. However, they are processed in a facility that also handles these allergens. Customers with severe allergies should consult their doctor before consuming.",
+    "input_tokens": 1235,
+    "output_tokens": 40,
+    "latency_s": 0.81
+  },
+  {
+    "question": "Can I get a wholesale deal for my café?",
+    "answer": "Yes! Cafes, offices, and restaurants can apply for wholesale pricing by filling out the bulk order form on the website. The minimum order is 50 units, and a sales representative will respond within 2 business days.",
+    "input_tokens": 1234,
+    "output_tokens": 46,
+    "latency_s": 0.97
+  },
+  {
+    "question": "My order arrived with a cracked bottle. What do I do?",
+    "answer": "If you receive a damaged or incorrect product, you are eligible for a free replacement or full refund within 7 days of delivery. \n\nCould you please provide your order number and a photo of the item? Once you share those, I will escalate this to our support team for you!",
+    "input_tokens": 1237,
+    "output_tokens": 58,
+    "latency_s": 0.84
+  },
+  {
+    "question": "Can I use a discount code on my subscription order?",
+    "answer": "No, discount codes cannot be applied to already-discounted subscription orders or combined with other ongoing offers.",
+    "input_tokens": 1235,
+    "output_tokens": 21,
+    "latency_s": 0.97
+  },
+  {
+    "question": "What temperature should I store unopened cold brew at?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Unopened cold brew bottles are also good for 6 months from the manufacturing date when stored in a cool, dark place.",
+    "input_tokens": 1234,
+    "output_tokens": 39,
+    "latency_s": 0.8
+  },
+  {
+    "question": "Do you offer oat milk or plant-based lattes?",
+    "answer": "Daily Brew cold brew is made with 100% Arabica coffee beans and filtered water, with no preservatives, additives, or dairy added, making it suitable for vegans. \n\nI am not sure if we offer oat milk lattes specifically. Would you like me to connect you to the support team?",
+    "input_tokens": 1236,
+    "output_tokens": 63,
+    "latency_s": 0.89
+  }
+]

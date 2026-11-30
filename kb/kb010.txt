@@ -1,0 +1,5 @@
+- id: kb-010
+topic: packaging
+text: Daily Brew cold brew bottles are made from food-grade PET plastic.
+They are recyclable. Customers are encouraged to rinse and deposit them at
+nearby recycling points.

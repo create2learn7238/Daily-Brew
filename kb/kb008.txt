@@ -1,0 +1,5 @@
+- id: kb-008
+topic: allergens
+text: Daily Brew products do not contain gluten, nuts, soy, or dairy.
+However, they are processed in a facility that also handles these allergens.
+Customers with severe allergies should consult their doctor before consuming.

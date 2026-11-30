@@ -1,0 +1,5 @@
+- id: kb-016
+topic: missing-order
+text: If an order has not arrived after 7 business days, ask the customer
+for their order number and registered email. Check the tracking status and
+escalate to the logistics team if the shipment appears stuck or lost.

@@ -1,0 +1,5 @@
+- id: kb-011
+topic: flavours
+text: Daily Brew currently offers three cold brew flavours: Original Black,
+Hazelnut, and Vanilla. Instant coffee is available in Classic and Dark Roast.
+Seasonal flavours are launched periodically and announced on the website.

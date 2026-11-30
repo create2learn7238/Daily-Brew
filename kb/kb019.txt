@@ -1,0 +1,5 @@
+- id: kb-019
+topic: account
+text: Customers can manage their profile, addresses, and past orders by
+logging into their account on the Daily Brew website or app. For forgotten
+passwords, use the 'Forgot Password' link on the login page.

@@ -1,0 +1,5 @@
+- id: kb-017
+topic: brewing-equipment
+text: Daily Brew recommends using a French press or a mason jar with a
+fine mesh strainer for home brewing. Avoid paper filters as they absorb the
+natural oils that give cold brew its smooth, rich flavour.

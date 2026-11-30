@@ -1,0 +1,5 @@
+- id: kb-007
+topic: ingredients
+text: Daily Brew cold brew is made with 100% Arabica coffee beans
+and filtered water. No preservatives, additives, or dairy are added. It is suitable
+for vegans.

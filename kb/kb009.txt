@@ -1,0 +1,5 @@
+- id: kb-009
+topic: subscription
+text: Customers can subscribe for monthly deliveries at a 10% discount.
+Subscriptions can be paused, modified, or cancelled anytime from the account
+dashboard or by contacting support at least 3 days before the next billing date.

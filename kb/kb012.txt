@@ -1,0 +1,5 @@
+- id: kb-012
+topic: wholesale
+text: Cafes, offices, and restaurants can apply for wholesale pricing by
+filling out the bulk order form on the website. Minimum order is 50 units.
+A sales representative will respond within 2 business days.

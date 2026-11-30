@@ -1,0 +1,5 @@
+- id: kb-018
+topic: gifting
+text: Daily Brew offers curated gift sets that can be personalised with a
+handwritten message at checkout. Gift sets are available year-round and ship
+in branded packaging. Delivery timelines are the same as standard orders.

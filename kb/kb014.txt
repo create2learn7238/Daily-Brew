@@ -1,0 +1,5 @@
+- id: kb-014
+topic: payment
+text: Daily Brew accepts UPI, net banking, all major credit and debit cards,
+and cash on delivery in select pin codes. EMI options are available on orders
+above Rs. 999 through select bank cards.
