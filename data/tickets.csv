@@ -1,0 +1,21 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-11-25T09:00:00,email,"Order shipped last week, still not delivered.",open
+T504,9876500100,2026-11-25T14:00:00,email,"Order shipped last week, still not delivered.",open
+T505,9876500100,2026-11-25T19:00:00,email,Can you share the AWB number for my order?,open
+T506,9876500101,2026-11-26T00:00:00,email,"Package shows returned, I never refused delivery.",open
+T507,9876500101,2026-11-26T05:00:00,email,where is my order??,open
+T508,9876500102,2026-11-26T10:00:00,whatsapp,"Package shows returned, I never refused delivery.",open
+T509,9876500103,2026-11-26T15:00:00,email,Need urgent update on my coffee order.,open
+T510,9876500104,2026-11-26T20:00:00,whatsapp,"Order shipped last week, still not delivered.",open
+T511,9876500105,2026-11-27T01:00:00,email,"Order shipped last week, still not delivered.",open
+T512,9876500106,2026-11-27T06:00:00,whatsapp,"Order shipped last week, still not delivered.",open
+T513,9876500107,2026-11-27T11:00:00,whatsapp,Can you share the AWB number for my order?,open
+T514,9876500108,2026-11-27T16:00:00,whatsapp,where is my order??,open
+T515,9876500109,2026-11-27T21:00:00,email,"Order shipped last week, still not delivered.",open
+T516,9876500110,2026-11-28T02:00:00,email,"I ordered 8 days ago, still waiting for delivery!",open
+T517,9876500111,2026-11-28T07:00:00,email,"Order shipped last week, still not delivered.",resolved
+T518,9876500112,2026-11-28T12:00:00,whatsapp,where is my order??,resolved
+T519,9876500113,2026-11-28T17:00:00,email,"Package shows returned, I never refused delivery.",resolved
+T520,9876500114,2026-11-28T22:00:00,whatsapp,"Package shows returned, I never refused delivery.",resolved

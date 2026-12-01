@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Brew — Support Order Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>Daily Brew — "Where Is My Order?" Support Tool</h1>
+        <p>Fast customer order lookup, status-based reply drafts &amp; delay alerts</p>
+      </div>
+      <div class="db-pill">SQLite Indexed · {{ "{:,}".format(total_orders) }} Orders</div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    {% if notice %}
+      <div class="notice">{{ notice }}</div>
+    {% endif %}
+
+    <!-- Summary KPI Cards -->
+    <section class="stats-grid">
+      <a class="stat-card" href="#recent-orders">
+        <div class="stat-label">Total Orders</div>
+        <div class="stat-value">{{ "{:,}".format(total_orders) }}</div>
+      </a>
+      <a class="stat-card" href="#open-tickets">
+        <div class="stat-label">Open Tickets</div>
+        <div class="stat-value">{{ open_tickets|length }}</div>
+      </a>
+      <a class="stat-card alert-red" href="#delayed-shipments">
+        <div class="stat-label">Delayed Shipments (&gt;7d)</div>
+        <div class="stat-value">{{ delayed_orders|length }}</div>
+      </a>
+      <a class="stat-card alert-amber" href="#repeat-customers">
+        <div class="stat-label">Repeat Open-Ticket Customers</div>
+        <div class="stat-value">{{ repeat_customers|length }}</div>
+      </a>
+    </section>
+
+    <!-- Search Card -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Search Customer Orders</h2>
+        <span class="muted">Lookup by phone number, Order ID, or AWB (returns all customer orders, newest first)</span>
+      </div>
+      <form class="search-form" method="GET" action="/">
+        <input type="text"
+               name="q"
+               value="{{ search_query }}"
+               placeholder="Enter phone (e.g. 9876500011), Order ID (DB10231), or AWB (DL883201)...">
+        <button class="btn" type="submit">Search</button>
+        {% if search_query %}
+          <a class="btn-secondary" href="/">Clear</a>
+        {% endif %}
+      </form>
+      <div class="quick-examples">
+        <span>Try:</span>
+        <a class="chip" href="/?q=9876500011">Phone: 9876500011</a>
+        <a class="chip" href="/?q=DB10231">Order: DB10231</a>
+        <a class="chip" href="/?q=DL883201">AWB: DL883201</a>
+        <a class="chip" href="/?q=9876500033">Returned: 9876500033</a>
+      </div>
+    </section>
+
+    <!-- Search Results Card -->
+    {% if search_query %}
+      <section class="card">
+        <div class="card-header">
+          <h2>Search Results for <code>{{ search_query }}</code></h2>
+          {% if search_orders %}
+            <span class="muted">{{ search_orders|length }} order(s) found · newest first</span>
+          {% endif %}
+        </div>
+
+        {% if search_orders %}
+          <div class="customer-bar">
+            <span><strong>Customer:</strong> {{ customer_info.name }}</span>
+            <span><strong>Phone:</strong> <code>{{ customer_info.phone }}</code></span>
+            <span><strong>Pincode:</strong> {{ customer_info.pincode }}</span>
+            {% if customer_info.open_tickets > 1 %}
+              <span class="badge flag-amber">{{ customer_info.open_tickets }} OPEN TICKETS</span>
+            {% elif customer_info.open_tickets == 1 %}
+              <span class="badge badge-open">1 OPEN TICKET</span>
+            {% endif %}
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Created</th>
+                  <th>Status</th>
+                  <th>Items</th>
+                  <th>Total</th>
+                  <th>Courier / AWB</th>
+                  <th>Flags</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for o in search_orders %}
+                  <tr class="{% if o.order_id == matched_oid %}row-match{% endif %} {% if o.is_delayed %}row-delayed{% endif %}">
+                    <td><strong>{{ o.order_id }}</strong></td>
+                    <td>{{ o.created_at[:16].replace('T', ' ') }}</td>
+                    <td><span class="badge badge-{{ o.status }}">{{ o.status }}</span></td>
+                    <td>{{ o['items'] }}</td>
+                    <td>₹{{ o.total }}</td>
+                    <td>
+                      {% if o.courier %}
+                        {{ o.courier }} · <code>{{ o.awb }}</code>
+                      {% else %}
+                        <span class="muted">—</span>
+                      {% endif %}
+                    </td>
+                    <td>
+                      {% if o.is_delayed %}
+                        <span class="badge flag-red">DELAYED &gt;7d</span>
+                      {% else %}
+                        <span class="muted">—</span>
+                      {% endif %}
+                    </td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        {% else %}
+          <p class="muted">No orders matched <code>{{ search_query }}</code>. Check the phone number, Order ID, or AWB and try again.</p>
+        {% endif %}
+      </section>
+    {% endif %}
+
+    <!-- Flagged: Repeat Open-Ticket Customers -->
+    <section class="card" id="repeat-customers">
+      <div class="card-header">
+        <h2>Flagged: Customers with &gt;1 Open Ticket</h2>
+        <span class="muted">Click any customer to view all their orders</span>
+      </div>
+      {% if repeat_customers %}
+        <div class="repeat-list">
+          {% for rc in repeat_customers %}
+            <a class="repeat-pill" href="/?q={{ rc.customer_phone }}">
+              <span>{{ rc.customer_name or "Customer" }}</span>
+              <code>{{ rc.customer_phone }}</code>
+              <span class="badge flag-amber">{{ rc.open_count }} OPEN</span>
+            </a>
+          {% endfor %}
+        </div>
+      {% else %}
+        <p class="muted">No customers currently have more than 1 open ticket.</p>
+      {% endif %}
+    </section>
+
+    <!-- Open Tickets & Editable Suggested Replies -->
+    <section id="open-tickets">
+      <div class="card-header" style="margin-bottom: 14px;">
+        <h2>Open Support Tickets ({{ open_tickets|length }})</h2>
+        <span class="muted">Suggested reply is pre-filled from each customer's latest order status</span>
+      </div>
+
+      {% if open_tickets %}
+        <div class="tickets-grid">
+          {% for item in open_tickets %}
+            <div class="ticket-card {% if item.is_flagged %}ticket-flagged{% endif %}">
+              <div class="ticket-top">
+                <div class="ticket-meta">
+                  <strong>{{ item.ticket.ticket_id }}</strong> ·
+                  <a href="/?q={{ item.ticket.customer_phone }}">{{ item.customer_name }} ({{ item.ticket.customer_phone }})</a>
+                  <div>{{ item.ticket.channel|upper }} · {{ item.ticket.created_at[:16].replace('T', ' ') }}</div>
+                </div>
+                <div class="ticket-badges">
+                  <span class="badge badge-open">{{ item.ticket.status }}</span>
+                  {% if item.open_ticket_count > 1 %}
+                    <span class="badge flag-amber">REPEAT: {{ item.open_ticket_count }} OPEN</span>
+                  {% endif %}
+                </div>
+              </div>
+
+              <div class="customer-msg">“{{ item.ticket.message }}”</div>
+
+              <div class="latest-order-box">
+                {% if item.latest_order %}
+                  <strong>Latest Order:</strong>
+                  <a href="/?q={{ item.latest_order.order_id }}">{{ item.latest_order.order_id }}</a>
+                  <span class="badge badge-{{ item.latest_order.status }}">{{ item.latest_order.status }}</span>
+                  {% if item.latest_order_delayed %}
+                    <span class="badge flag-red">DELAYED &gt;7d</span>
+                  {% endif %}
+                  <div class="muted" style="margin-top: 4px;">
+                    {{ item.latest_order['items'] }} · ₹{{ item.latest_order.total }} · {{ item.latest_order.created_at[:10] }}
+                    {% if item.latest_order.courier %}
+                      · {{ item.latest_order.courier }} ({{ item.latest_order.awb }})
+                    {% endif %}
+                  </div>
+                {% else %}
+                  <span class="muted">No orders found for phone {{ item.ticket.customer_phone }}.</span>
+                {% endif %}
+              </div>
+
+              <form class="reply-form" method="POST" action="/resolve">
+                <input type="hidden" name="ticket_id" value="{{ item.ticket.ticket_id }}">
+                <label for="reply-{{ item.ticket.ticket_id }}">Suggested Reply (editable):</label>
+                <textarea id="reply-{{ item.ticket.ticket_id }}" name="reply" rows="3">{{ item.suggested_reply }}</textarea>
+                <button class="btn" type="submit">Send Reply &amp; Mark Resolved</button>
+              </form>
+            </div>
+          {% endfor %}
+        </div>
+      {% else %}
+        <div class="card">
+          <p class="muted">All support tickets are resolved!</p>
+        </div>
+      {% endif %}
+    </section>
+
+    <!-- Flagged: Delayed Shipments (>7 days) -->
+    <section class="card" id="delayed-shipments">
+      <div class="card-header">
+        <h2>Flagged: Shipped &gt;7 Days Ago &amp; Not Delivered ({{ delayed_orders|length }})</h2>
+        <span class="muted">Showing oldest 15 delayed shipments</span>
+      </div>
+      {% if delayed_orders %}
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Shipped Date</th>
+                <th>Customer</th>
+                <th>Items</th>
+                <th>Courier / AWB</th>
+                <th>Flag</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for o in delayed_orders[:15] %}
+                <tr class="row-delayed">
+                  <td><a href="/?q={{ o.order_id }}"><strong>{{ o.order_id }}</strong></a></td>
+                  <td>{{ o.created_at[:10] }}</td>
+                  <td>{{ o.customer_name }} (<a href="/?q={{ o.customer_phone }}">{{ o.customer_phone }}</a>)</td>
+                  <td>{{ o['items'] }}</td>
+                  <td>{{ o.courier }} · <code>{{ o.awb }}</code></td>
+                  <td><span class="badge flag-red">DELAYED &gt;7d</span></td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      {% else %}
+        <p class="muted">No delayed shipments found.</p>
+      {% endif %}
+    </section>
+
+    <!-- Recent Orders Snapshot -->
+    <section class="card" id="recent-orders">
+      <div class="card-header">
+        <h2>Recent Orders (Latest 10)</h2>
+        <span class="muted">Use the search bar above to inspect any customer's full history</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Created</th>
+              <th>Status</th>
+              <th>Customer</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Courier / AWB</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for o in recent_orders %}
+              <tr class="{% if o.is_delayed %}row-delayed{% endif %}">
+                <td><a href="/?q={{ o.order_id }}"><strong>{{ o.order_id }}</strong></a></td>
+                <td>{{ o.created_at[:16].replace('T', ' ') }}</td>
+                <td>
+                  <span class="badge badge-{{ o.status }}">{{ o.status }}</span>
+                  {% if o.is_delayed %}
+                    <span class="badge flag-red">&gt;7d</span>
+                  {% endif %}
+                </td>
+                <td>{{ o.customer_name }} (<a href="/?q={{ o.customer_phone }}">{{ o.customer_phone }}</a>)</td>
+                <td>{{ o['items'] }}</td>
+                <td>₹{{ o.total }}</td>
+                <td>
+                  {% if o.courier %}
+                    {{ o.courier }} · <code>{{ o.awb }}</code>
+                  {% else %}
+                    <span class="muted">—</span>
+                  {% endif %}
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
