@@ -152,7 +152,7 @@ Then open **`http://127.0.0.1:5000`** in your browser.
   - Highlights **customers with more than 1 open ticket** (`REPEAT`) in a top flag panel, ticket badges, and customer search summaries.
 
 ### 5. Scaling to 1 Lakh (100,000) Orders
-Scanning a 1,00,000-row CSV file line by line on every search is an $O(N)$ linear scan, which would become noticeably slow under frequent support lookups.
+**Yes — search in `app.py` would still be fast at 1 lakh (100,000) orders.** By contrast, scanning a 1,00,000-row CSV file line by line on every search is an $O(N)$ linear scan, which would become noticeably slow under frequent support lookups.
 
 To keep searches fast at 1 lakh+ orders, `app.py` stores orders and tickets in **SQLite (`data/support.db`) with B-tree indexes**:
 - `orders(order_id)` (`PRIMARY KEY` B-tree index)
