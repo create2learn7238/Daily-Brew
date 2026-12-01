@@ -11,7 +11,7 @@
 - **AI's original output:** It looked over the code without running it and said kb-004 and kb-003 would "probably" be retrieved.
 - **What was wrong:** When I actually ran it, Q4 missed kb-004 and Q5 missed kb-003. BM25 only matches exact words, so `pregnant` and `pregnancy` look unrelated to it, and so do `order` and `shipment`.
 - **How I identified it:** I asked the AI to write `test_retrieval.py`, which prints the retrieved KB IDs for each question. The output didn't match what the AI had said.
-- **Correction I made:** I didn't change `improved.py`. I noted both misses as known failures in the README.
+- **Correction I made:** I didn't change `improved.py`. I recorded both misses as known retrieval failures in my development notes (`AI_Notes.md` and `ai-logs/`) instead of tuning the code to pass them.
 
 ### Mistake 3: The README didn't follow my template
 - **AI's original output:** It added a "reduction" table that wasn't in my template.
